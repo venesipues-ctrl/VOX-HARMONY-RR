@@ -1,0 +1,17 @@
+VOX HARMONY RR - VST3 para Windows 64 bits
+
+GENERAR EL PLUGIN
+1. Crea en GitHub un repositorio nuevo (VOX-HARMONY-RR).
+2. Descomprime el ZIP y sube CMakeLists.txt y la carpeta Source (Add file > Upload files).
+3. Add file > Create new file, nombre exacto: .github/workflows/build.yml
+   Pega el contenido del archivo build.yml y guarda (Commit).
+4. Pestaña Actions: espera la marca verde y descarga VoxHarmonyRR-VST3.
+5. Copia la carpeta "Vox Harmony RR.vst3" en C:\Program Files\Common Files\VST3
+6. En FL Studio: Options > Manage plugins > Find installed plugins.
+
+USO
+- Ponlo en el canal de una voz sola, seca y limpia.
+- Elige TONALIDAD y ESCALA de la canción. NOTA define cada armonía.
+- GARGANTA: negativo = más grave/grande; positivo = más fina. Usa -2 a +2 para sonar natural.
+- INTERVALO FIJO ignora la escala.
+- El botón CORO de cada armonía activa sus copias; CORO GENERAL regula intensidad y voces.
